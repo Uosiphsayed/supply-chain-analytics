@@ -67,7 +67,14 @@ images/   dashboard.png — KPI render built from the model
 
 ## Notes on the images
 
-`excel_dashboard_original.png` is a render of the workbook's `dash 2` sheet. Three of its six pivot charts include the pivot grand-total row (`Total Result`) as if it were a data point, which is why the warehouse bars look flat next to a 4.76B total and why the monthly chart reads as zero. `dashboard.png` re-plots the same measures from `Fact_Orders` without the total row, which is the version to show. The Excel slicer controls do not render outside Excel, so the panel on the right is empty in the screenshot.
+`excel_dashboard_original.png` is a render of the workbook's `dash 2` sheet, after these fixes:
+
+- the pivot grand-total row (`Total Result`) and the `(empty)` row were removed from the chart source ranges, so the warehouse and supplier charts show the four real warehouses and five real suppliers instead of being flattened by a 4.76B total;
+- the value axes on those two charts were pinned to zero;
+- the monthly chart's source range pointed at an empty pivot block, which is why it used to render as a flat line at zero. It now reads a monthly aggregation written to `calc!L60:M83` and shows 23 real months;
+- the title typos were corrected (`TOTSL REVENUE`, `Revenue By Order Statues`).
+
+`dashboard.png` is a separate, cleaner render of the same measures built with matplotlib from `Fact_Orders`. The Excel slicer controls do not render outside Excel, so the panel on the right is empty in the screenshot; inside Excel those slicers are live.
 
 ## How to reproduce
 
