@@ -1,0 +1,11 @@
+Supplier_Key,Supplier_Name,Supplier_Rating,Contract_Terms,Country
+S01,Alpha Source Co.,3.1,COD,EGYPT
+S02,Beta Logistics,4.3,COD,SAUDI ARABIA
+S03,Global Trading Ltd,3.5,NET 60,UAE
+S04,Nexus Corp.,4.8,NET 30,GERMANY
+S05,Apex Manufacturing,4.7,NET 60,CHINA
+S06,Zenith Supplies,3.1,NET 60,USA
+S07,Omega Industries,3.5,NET 30,EGYPT
+S08,Delta Wholesale,4.3,NET 30,CHINA
+S09,Prime Goods Inc.,3.4,NET 30,UAE
+S10,Horizon Global,3.3,COD,GERMANY

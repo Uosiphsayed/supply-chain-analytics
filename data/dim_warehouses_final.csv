@@ -1,0 +1,5 @@
+Warehouse_Key,Warehouse_Name,City,Jan_Capacity_M3,Feb_Capacity_M3,Mar_Capacity_M3
+W01,Main Cairo WH,Cairo,15000,15200,14800
+W02,Alexandria Port WH,ALEXANDRIA  ,12000,12100,12500
+W03,Riyadh Central WH,Riyadh,20000,20000,20500
+W04,Dubai Logistics Hub,DUBAI  ,25000,24800,25500

@@ -1,0 +1,51 @@
+Product_Key,Product_Name,Reorder_Level,Lead_Time_Days,Product_Details_Combined,Category_Clean,SUB_Category_Clean
+P001,Product 1,120,12,Electronics / sub-c,ELECTRONICS,SUB-C
+P002,Product 2,310,19,Electronics / sub-c,ELECTRONICS,SUB-C
+P003,Product 3,302,9,AUTO PARTS / sub-b,AUTO PARTS,SUB-B
+P004,Product 4,96,7,Furniture / SUB-A,FURNITURE,SUB-A
+P005,Product 5,436,14,Furniture / Sub-A,FURNITURE,SUB-A
+P006,Product 6,74,8,furniture / SUB-B,FURNITURE,SUB-B
+P007,Product 7,490,20,electronics / SUB-C,ELECTRONICS,SUB-C
+P008,Product 8,106,19,toys / sub-a,TOYS,SUB-A
+P009,Product 9,128,3,Electronics / sub-b,ELECTRONICS,SUB-B
+P010,Product 10,371,13,toys / sub-a,TOYS,SUB-A
+P011,Product 11,131,18,Apparel / SUB-D,APPAREL,SUB-D
+P012,Product 12,455,3,ELECTRONICS / Sub-C,ELECTRONICS,SUB-C
+P013,Product 13,398,6,ELECTRONICS / SUB-D,ELECTRONICS,SUB-D
+P014,Product 14,266,14,ELECTRONICS / Sub-C,ELECTRONICS,SUB-C
+P015,Product 15,355,12,Furniture / SUB-B,FURNITURE,SUB-B
+P016,Product 16,82,10,FURNITURE / sub-c,FURNITURE,SUB-C
+P017,Product 17,247,4,Toys / Sub-C,TOYS,SUB-C
+P018,Product 18,245,10,Toys / Sub-B,TOYS,SUB-B
+P019,Product 19,355,5,ELECTRONICS / sub-c,ELECTRONICS,SUB-C
+P020,Product 20,289,5,Toys / SUB-A,TOYS,SUB-A
+P021,Product 21,320,18,Furniture / sub-b,FURNITURE,SUB-B
+P022,Product 22,178,5,Toys / Sub-B,TOYS,SUB-B
+P023,Product 23,333,20,Apparel / sub-b,APPAREL,SUB-B
+P024,Product 24,490,7,FURNITURE / Sub-D,FURNITURE,SUB-D
+P025,Product 25,55,7,APPAREL / SUB-D,APPAREL,SUB-D
+P026,Product 26,398,18,Toys / SUB-C,TOYS,SUB-C
+P027,Product 27,419,20,auto parts / Sub-B,AUTO PARTS,SUB-B
+P028,Product 28,108,8,Electronics / Sub-C,ELECTRONICS,SUB-C
+P029,Product 29,399,11,furniture / sub-a,FURNITURE,SUB-A
+P030,Product 30,324,19,Apparel / SUB-B,APPAREL,SUB-B
+P031,Product 31,434,16,auto parts / Sub-A,AUTO PARTS,SUB-A
+P032,Product 32,186,9,Auto Parts / SUB-C,AUTO PARTS,SUB-C
+P033,Product 33,443,20,furniture / sub-d,FURNITURE,SUB-D
+P034,Product 34,378,9,furniture / sub-c,FURNITURE,SUB-C
+P035,Product 35,224,12,Auto Parts / sub-a,AUTO PARTS,SUB-A
+P036,Product 36,107,15,Electronics / SUB-B,ELECTRONICS,SUB-B
+P037,Product 37,200,14,Electronics / SUB-C,ELECTRONICS,SUB-C
+P038,Product 38,272,17,apparel / Sub-B,APPAREL,SUB-B
+P039,Product 39,130,19,electronics / Sub-D,ELECTRONICS,SUB-D
+P040,Product 40,282,17,Auto Parts / Sub-D,AUTO PARTS,SUB-D
+P041,Product 41,51,6,auto parts / SUB-D,AUTO PARTS,SUB-D
+P042,Product 42,419,10,TOYS / SUB-B,TOYS,SUB-B
+P043,Product 43,498,10,Auto Parts / SUB-C,AUTO PARTS,SUB-C
+P044,Product 44,418,5,electronics / SUB-B,ELECTRONICS,SUB-B
+P045,Product 45,184,13,apparel / Sub-B,APPAREL,SUB-B
+P046,Product 46,306,3,toys / Sub-C,TOYS,SUB-C
+P047,Product 47,440,20,Electronics / Sub-D,ELECTRONICS,SUB-D
+P048,Product 48,141,10,Apparel / sub-d,APPAREL,SUB-D
+P049,Product 49,309,10,electronics / SUB-C,ELECTRONICS,SUB-C
+P050,Product 50,104,3,toys / sub-b,TOYS,SUB-B
